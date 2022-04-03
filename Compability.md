@@ -1,0 +1,6 @@
+[Compatibility.md](https://github.com/aHobowhosnameisu/PandeLootPlus/files/8405830/Compatibility.md)
+[Config-Files-Explanation.md](https://github.com/aHobowhosnameisu/PandeLootPlus/files/8405831/Config-Files-Explanation.md)
+[Flags.md](https://github.com/aHobowhosnameisu/PandeLootPlus/files/8405832/Flags.md)
+[Home.md](https://github.com/aHobowhosnameisu/PandeLootPlus/files/8405833/Home.md)
+[Internal-Placeholders.md](https://github.com/aHobowhosnameisu/PandeLootPlus/files/8405834/Internal-Placeholders.md)
+[Syntax.md](https://github.com/aHobowhosnameisu/PandeLootPlus/files/8405835/Syntax.md)
